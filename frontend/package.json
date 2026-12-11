@@ -5,7 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc --noEmit && vite build",
+    "build": "vue-tsc --noEmit && node scripts/build-site.mjs",
+    "build:root": "vue-tsc --noEmit && vite build",
+    "build:ranger": "vue-tsc --noEmit && VITE_BASE=/ranger/ VITE_OUT_DIR=dist-ranger VITE_RELEASE_SOURCE=ranger vite build",
+    "deploy:assemble": "node scripts/build-site.mjs",
+    "serve": "node scripts/serve-site.mjs --root dist --port 8000",
+    "serve:deploy": "node scripts/serve-site.mjs --root deploy --port 8001",
     "preview": "vite preview",
     "typecheck": "vue-tsc --noEmit",
     "test": "vitest run"

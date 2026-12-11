@@ -1,0 +1,14 @@
+# 依赖与构建产物在镜像内重新安装/构建，避免宿主机（glibc）node_modules 覆盖 Alpine 依赖
+node_modules/
+**/node_modules/
+dist/
+dist-ranger/
+deploy/ranger/
+*.log
+npm-debug.log*
+.git/
+.gitignore
+.DS_Store
+.vscode/
+.idea/
+coverage/

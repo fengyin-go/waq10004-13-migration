@@ -1,3 +1,34 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>现场路线图册</title></head>
-<body><nav><a href="/">返回工作台</a></nav><main><h1>现场路线图册</h1><p>北岭步道 · 三段观察路线</p><button id="open">查看沿线剖面</button><section id="profile" aria-live="polite"></section></main><script type="module" src="./desk.js"></script></body></html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23175849'/%3E%3Cpath d='M7 22 L13 12 L19 18 L25 8' stroke='%23dce9cc' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <title>现场路线图册</title>
+  </head>
+  <body>
+    <nav class="atlas-nav">
+      <a id="back-workbench" class="atlas-nav-link" href="./">返回工作台</a>
+      <span class="atlas-release" data-testid="atlas-release" id="atlas-release"></span>
+    </nav>
+    <main class="atlas-main">
+      <header class="atlas-head">
+        <h1>现场路线图册</h1>
+        <p class="atlas-sub">北岭步道 · 三段观察路线</p>
+        <p class="atlas-order" data-testid="atlas-order-code">
+          路线交接单编号：<strong id="atlas-code">BL-LX-2026-001</strong>（北岭班组 · 同号在途）
+        </p>
+      </header>
+      <button id="open" class="atlas-btn" type="button" data-testid="open-profile">查看沿线剖面</button>
+      <section id="profile" class="atlas-profile" aria-live="polite" data-testid="profile"></section>
+      <section id="handoff-carry" class="carry" data-testid="handoff-carry" hidden>
+        <h2>三段剖面已加载，可携带路线交接单回工作台办理</h2>
+        <p id="carry-text" class="carry-text" data-testid="carry-text"></p>
+        <a id="carry-link" class="carry-link" data-testid="carry-link" href="#">&nbsp;带回路线交接单，回工作台办理&nbsp;</a>
+        <p id="carry-note" class="carry-note" data-testid="carry-note"></p>
+      </section>
+      <p class="atlas-foot">剖面脚本在点击「查看沿线剖面」后才按需加载；图册与工作台同属一个站点，交接单按原编号同号核对。</p>
+    </main>
+    <script type="module" src="./desk.js"></script>
+  </body>
+</html>
